@@ -26,7 +26,7 @@ Covering - Chapters 5<br>
 
 ***
 
-**Meeting - November 16, 2023 at 2:00-3:00 PM PT / 5:00-6:00 PM ET** <br>
+**Meeting - November 15, 2023 at 2:00-3:00 PM PT / 5:00-6:00 PM ET** <br>
 
 _Moved up due to the holidays_
 
