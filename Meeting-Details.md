@@ -83,3 +83,11 @@ Designing Data-Intensive Applications<br>
 Covering - Chapter 11<br>
 
 ***
+
+***
+
+**Meeting - August 28, 2024 at 2:00-3:00 PM PT / 5:00-6:00 PM ET** <br>
+Designing Data-Intensive Applications<br>
+Covering - Chapter 12<br>
+
+***
