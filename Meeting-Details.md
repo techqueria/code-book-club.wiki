@@ -31,44 +31,54 @@ Covering - Chapter 4<br>
 _Moved up due to the holidays_
 
 Designing Data-Intensive Applications<br>
-Covering - Chapter 5<br>
+Covering - Part 1 Review <br>
 
 ***
 
 **Meeting - December 20, 2023 at 2:00-3:00 PM PT / 5:00-6:00 PM ET** <br>
 
-_Moved up due to the holidays_
+_No meeting!_
 
-Designing Data-Intensive Applications<br>
-Covering - Chapter 6<br>
 
 ***
 
 **Meeting - January 31, 2024 at 2:00-3:00 PM PT / 5:00-6:00 PM ET** <br>
 Designing Data-Intensive Applications<br>
-Covering - Chapter 7<br>
+Covering - Chapter 5<br>
 
 ***
 
 **Meeting - February 28, 2024 at 2:00-3:00 PM PT / 5:00-6:00 PM ET** <br>
 Designing Data-Intensive Applications<br>
-Covering - Chapter 8<br>
+Covering - Chapter 6<br>
 
 ***
 
 **Meeting - March 27, 2024 at 2:00-3:00 PM PT / 5:00-6:00 PM ET** <br>
 Designing Data-Intensive Applications<br>
-Covering - Chapter 9<br>
+Covering - Chapter 7<br>
 
 ***
 
 **Meeting - April 24, 2024 at 2:00-3:00 PM PT / 5:00-6:00 PM ET** <br>
 Designing Data-Intensive Applications<br>
-Covering - Chapter 10<br>
+Covering - Chapter 8<br>
 
 ***
 
 **Meeting - May 29, 2024 at 2:00-3:00 PM PT / 5:00-6:00 PM ET** <br>
+Designing Data-Intensive Applications<br>
+Covering - Chapter 9<br>
+
+***
+
+**Meeting - June 26, 2024 at 2:00-3:00 PM PT / 5:00-6:00 PM ET** <br>
+Designing Data-Intensive Applications<br>
+Covering - Chapter 10<br>
+
+***
+
+**Meeting - July 31, 2024 at 2:00-3:00 PM PT / 5:00-6:00 PM ET** <br>
 Designing Data-Intensive Applications<br>
 Covering - Chapter 11<br>
 
